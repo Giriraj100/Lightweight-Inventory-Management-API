@@ -1,0 +1,55 @@
+# Postman CRUD Operations Guide
+
+Base URL: http://127.0.0.1:5000
+
+---
+
+## 1. Create a Product (POST)
+- **Method:** POST
+- **URL:** {{Base URL}}/products
+- **Headers:** 
+  - Key: `Content-Type`, Value: `application/json`
+- **Body (raw JSON):**
+```json
+{
+    "name": "Mechanical Keyboard",
+    "quantity": 25,
+    "price": 89.99
+}
+```
+
+---
+
+## 2. Get All Products (GET)
+- **Method:** GET
+- **URL:** {{Base URL}}/products
+
+---
+
+## 3. Get Single Product (GET)
+- **Method:** GET
+- **URL:** {{Base URL}}/products/1
+  *(Replace '1' with the actual ID of a product)*
+
+---
+
+## 4. Update a Product (PUT)
+- **Method:** PUT
+- **URL:** {{Base URL}}/products/1
+  *(Replace '1' with the actual ID)*
+- **Headers:** 
+  - Key: `Content-Type`, Value: `application/json`
+- **Body (raw JSON):**
+```json
+{
+    "name": "Gaming Keyboard",
+    "price": 79.99
+}
+```
+
+---
+
+## 5. Delete a Product (DELETE)
+- **Method:** DELETE
+- **URL:** {{Base URL}}/products/1
+  *(Replace '1' with the actual ID)*
